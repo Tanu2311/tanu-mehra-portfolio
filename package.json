@@ -1,3 +1,4 @@
+
 {
   "name": "tanu-mehra-portfolio",
   "private": true,
@@ -10,13 +11,12 @@
     "deploy": "npm run build && gh-pages -d dist"
   },
   "dependencies": {
-    "@vitejs/plugin-react": "latest",
-    "react": "latest",
-    "react-dom": "latest",
-    "vite": "latest"
+    "react": "18.3.1",
+    "react-dom": "18.3.1"
   },
   "devDependencies": {
-    "@rollup/rollup-win32-arm64-msvc": "^4.70.2",
-    "gh-pages": "latest"
+    "@vitejs/plugin-react": "4.3.4",
+    "vite": "4.5.14",
+    "gh-pages": "6.3.0"
   }
 }
